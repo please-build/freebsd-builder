@@ -7,3 +7,12 @@ guaranteed to be useful for any other purpose.
 ## Changes to upstream
 
 * Only the FreeBSD 14.3 x86-64 image is built.
+
+## Release version numbering
+
+Releases are versioned similarly to how they are upstream. Version numbers take the form `vX.Y.Z-please.N`, where:
+
+- `X.Y.Z` is the [upstream release](https://github.com/cross-platform-actions/freebsd-builder/releases) on which this
+  release is based;
+- `N` is a build revision specific to this repo, which is incremented each time a release is created and is reset to 1
+  whenever the repo is rebased on a newer upstream release.
