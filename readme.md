@@ -6,7 +6,11 @@ guaranteed to be useful for any other purpose.
 
 ## Changes to upstream
 
-* Only the FreeBSD 14.3 x86-64 image is built.
+- Only the FreeBSD 14.3 x86-64 image is built.
+- Additional run-time dependencies for Please and the `pleasew` script are installed from Ports:
+  - bash
+  - curl
+  - git
 
 ## Release version numbering
 
