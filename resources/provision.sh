@@ -138,7 +138,7 @@ install_extra_packages() {
     ASSUME_ALWAYS_YES=yes pkg install $(echo "$pkgs" | grep -v '^\s*\(#\|\s*$\)' | sed -e 's/^\s*//' | '\n' ' ')
   else
     bootstrap_pkg
-    echo "$pkgs" | grep -v '^\s*\(#\|\s*$\)' | | sed -e 's/^\s*//' | while IFS= read -r pkg; do
+    echo "$pkgs" | grep -v '^\s*\(#\|\s*$\)' | sed -e 's/^\s*//' | while IFS= read -r pkg; do
       install_local_package "$pkg"
     done
   fi
