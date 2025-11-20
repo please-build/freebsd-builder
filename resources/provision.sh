@@ -124,23 +124,14 @@ install_local_package() {
 }
 
 install_extra_packages() {
-  local pkgs="
-    # Inherited from upstream freebsd-builder:
-    sudo
-    rsync
-    # Additional run-time dependencies for pleasew:
-    bash
-    curl
-    # Additional run-time dependencies for Please:
-    git
-  "
   if upstream_pkg_site_available; then
-    ASSUME_ALWAYS_YES=yes pkg install $(echo "$pkgs" | grep -v '^\s*\(#\|\s*$\)' | sed -e 's/^[[:space:]]*//' | tr '\n' ' ')
+    ASSUME_ALWAYS_YES=yes pkg install sudo bash curl rsync
   else
     bootstrap_pkg
-    echo "$pkgs" | grep -v '^\s*\(#\|\s*$\)' | sed -e 's/^[[:space:]]*//' | while IFS= read -r pkg; do
-      install_local_package "$pkg"
-    done
+    install_local_package sudo
+    install_local_package bash
+    install_local_package curl
+    install_local_package rsync
   fi
 }
 
