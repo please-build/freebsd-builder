@@ -26,7 +26,7 @@ ASSUME_ALWAYS_YES=yes pkg install bash git
 # Install dependencies for python-rules:
 # - The python31* packages install various Python interpreters to /usr/local. They also install the dependencies
 #   necessary to run these interpreters, which is helpful for the "in-repo" Python interpreters we define for FreeBSD
-#   in the python-rules tests (which are really just extracted versions of these packages).
+#   in python-rules (they're really just extracted versions of these packages).
 # - The py31*-sqlite3 packages install the sqlite3 standard library module for each interpreter installed above.
 # - The python3 package installs a /usr/local/bin/python3 symlink that points to the interpreter for the default Python
 #   version, one of which will have been installed above.
