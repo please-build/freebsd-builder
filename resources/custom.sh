@@ -12,9 +12,6 @@ pypi_wheel() {
     curl -L "https://files.pythonhosted.org/packages/py3/${initial}/${package}/${package}-${version}-py3-none-any.whl"
 }
 
-# Switch from the Quarterly Ports branch to Latest - Quarterly doesn't yet contain packages for Python 3.13 and 3.14.
-mkdir -p /usr/local/etc/pkg/repos
-echo 'FreeBSD: { url: "https://pkg.freebsd.org/${ABI}/latest" }' > /usr/local/etc/pkg/repos/freebsd-latest.conf
 ASSUME_ALWAYS_YES=yes pkg update -f
 
 # Install run-time dependencies for the pleasew script (https://github.com/thought-machine/please/blob/master/pleasew).
