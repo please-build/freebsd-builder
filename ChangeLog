@@ -1,3 +1,13 @@
+Version 0.12.0-please.4
+-----------------------
+    * Switch from Latest to Quarterly Ports branch (#10)
+      This also upgrades the following Python packages:
+      * `python310` (3.10.20_4)
+      * `python311` (3.11.15_4)
+      * `python312` (3.12.13_3)
+      * `python313` (3.13.14)
+      * `python314` (3.14.6)
+
 Version 0.12.0-please.3
 -----------------------
     * Install Please run-time dependencies (#5)
